@@ -46,7 +46,7 @@
     "binaryName": "QueueCalc",
     "resourcesPath": "/docs/",
     "clientLibrary": "docs/libs/neutralino.js",
-    "binaryVersion": "6.2.0",
-    "clientVersion": "6.2.0"
+    "binaryVersion": "6.5.0",
+    "clientVersion": "6.5.0"
   }
 }
